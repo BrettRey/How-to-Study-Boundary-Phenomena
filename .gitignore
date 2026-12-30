@@ -41,3 +41,7 @@ Programme*.pdf
 
 # Referee reports and decision letters are not ours to publish (public repo)
 reviews/
+submission/revision-*/cover-letter.md
+submission/revision-*/response.md
+submission/CJL_REVIEWERS.md
+submission/CJL_REVIEWERS.docx
